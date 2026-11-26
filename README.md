@@ -6,15 +6,26 @@ Free tools built by Otabek Ibragimov, a Python/FastAPI backend developer from Na
 
 <img src="https://github.com/user-attachments/assets/7f54a646-e23c-4ab3-9fb3-65f6077bc071" alt="ZoneID Guard poster: smart security system" width="700" />
 
-A free Windows app that turns your PC and webcam into a smart security assistant. If someone enters your room while you are away, the app detects the person, saves a clear face snapshot and sends you an alert in Telegram.
+A free Windows app that turns your PC and webcam into a smart security assistant for the owner's own computer. If someone enters your room while you are away, the app detects the person, saves a clear face snapshot, records a short video and sends you an alert in Telegram. Current client version: v3.8.1.
 
-- Detects one or several people and saves a clear face snapshot
-- Full control from Telegram or a web panel
-- Live view: video and audio
-- Recording of video, audio and screen
-- Locking of Windows, keyboard and mouse
-- Control of several computers from one place
+### Features
+
+- Monitoring: photo, video (start/stop), 10 s audio and 15 s screen recording. A new person triggers an automatic video and a Telegram alert
+- AI recognition of known and unknown faces, with a separate mode when the owner is away
+- Live view: separate temporary (10-minute) real-time links for the camera and for the screen
+- PC control (owner only): keyboard and mouse lock (unlocks itself after 60 minutes), webcam on/off, Windows lock, Windows shutdown
+- USB security (v3.8.1): optional removable-drive block, plus control of unknown USB devices (flash drive, keyboard, mouse). New unknown devices are blocked automatically and you allow or reject them from the bot. Devices that are already connected are not touched
+- Hardware monitoring: checks the motherboard, BIOS, CPU, disk, RAM and Wi-Fi/Bluetooth module every 6 hours and alerts you in Telegram if something is replaced or removed
+- Communication (v3.8): text-to-speech through the PC speakers, voice message playback, and a full-screen large-text message (10/30/60 seconds or closed manually)
+- Guard control: QR-code lock, auto-recording on/off, stopping surveillance without turning Windows off
+- Multiple computers: connect several PCs to one account and choose the active one
+- Two control channels: a Telegram bot with a button panel and a redesigned Mini App
+- Signed auto-updates: updates are verified with an ECDSA signature, so a fake file is not installed
 - Photos, video and audio are mostly stored locally on your own computer
+
+Deliberately not included: fully disabling the keyboard and mouse, and blocking Task Manager. They would take away the PC owner's right to regain control of their own computer.
+
+Intended for protecting your own computer.
 
 Website: https://zoneid.uz  
 Article: https://dev.to/o1bragimov/zoneid-guard-a-free-ai-security-system-for-your-pc-controlled-from-telegram-4nkb
@@ -44,3 +55,4 @@ Article: https://dev.to/o1bragimov/zoneid-translit-convert-uzbek-latin-and-cyril
 
 Telegram: https://t.me/o1bragimov  
 GitHub: https://github.com/o1bragimov
+
