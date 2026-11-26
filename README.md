@@ -36,9 +36,15 @@ Article: https://dev.to/o1bragimov/zoneid-guard-a-free-ai-security-system-for-yo
 | --- | --- |
 | <img src="https://github.com/user-attachments/assets/29825734-7be3-44bd-b120-da9cb5978c56" alt="ZoneID Guard desktop app with live camera view" width="320" /> | <img src="https://github.com/user-attachments/assets/19024b60-0912-44a5-94d4-e5a834345403" alt="ZoneID Guard About screen with feature list" width="420" /> |
 
-| Telegram bot: control panel (photo, voice, screen, video, live view, PC and Guard control) | Web panel: protection status and quick actions (photo, video, audio, screen, live, events) |
+### Telegram bot and Mini App (v3.8.1)
+
+| Telegram bot: control panel (media, live view, communication, PC and Guard control, settings, computers) | Mini App: protection status and quick actions (photo, video, audio, screen) |
 | --- | --- |
-| <img src="https://github.com/user-attachments/assets/86db4c68-b313-4421-9e8f-31d3b1dbced7" alt="ZoneID Guard Telegram bot control panel" width="280" /> | <img src="https://github.com/user-attachments/assets/d730bbff-064e-4ae6-b69f-9325e3a70b7e" alt="ZoneID Guard web panel" width="280" /> |
+| <img src="https://github.com/user-attachments/assets/c33f0d70-1bd9-4d5f-93fc-8f8f8b186650" alt="ZoneID Guard Telegram bot control panel" width="280" /> | <img src="https://github.com/user-attachments/assets/d0d7003a-01f1-410b-a6b1-db75d10313ad" alt="ZoneID Guard Mini App control screen with protection status" width="280" /> |
+
+| Mini App: PC control (Windows lock, keyboard, mouse, webcam, USB drive block, unknown USB guard, shutdown) | Mini App: devices (computers, cameras, microphones) | Mini App: communication (text-to-speech, voice message, full-screen message) |
+| --- | --- | --- |
+| <img src="https://github.com/user-attachments/assets/617f4964-708e-4b7d-b4f7-e0b2f1e88ca7" alt="ZoneID Guard Mini App PC control with unknown USB guard" width="260" /> | <img src="https://github.com/user-attachments/assets/10156dc4-8935-4cc5-88c4-58f453bc1f15" alt="ZoneID Guard Mini App devices screen" width="260" /> | <img src="https://github.com/user-attachments/assets/7f481eb1-3d82-4c52-a80a-2f896ada4e14" alt="ZoneID Guard Mini App communication screen" width="260" /> |
 
 ## ZoneID Translit
 
@@ -55,4 +61,3 @@ Article: https://dev.to/o1bragimov/zoneid-translit-convert-uzbek-latin-and-cyril
 
 Telegram: https://t.me/o1bragimov  
 GitHub: https://github.com/o1bragimov
-
